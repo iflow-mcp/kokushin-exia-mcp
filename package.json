@@ -1,10 +1,10 @@
 {
-  "name": "exia-mcp",
+  "name": "@iflow-mcp/kokushin-exia-mcp",
   "version": "1.0.0",
   "main": "dist/index.js",
   "type": "module",
   "bin": {
-    "exia-mcp": "dist/index.js"
+    "iflow-mcp-kokushin-exia-mcp": "dist/index.js"
   },
   "scripts": {
     "build": "tsc && chmod +x dist/index.js",
